@@ -1,3 +1,7 @@
+> **Fork experimental DualsenseFX + MissionControl 0.16.1 para Switch 1 / firmware 23.5.0.**
+> Instalação, limites e testes: [guia em português](README_FX_23_5_PTBR.md).
+> Requer Atmosphère 1.12.2+. Ainda precisa de teste físico; haptics HD são opcionais e experimentais.
+
 <p align="left">
 <a href="https://github.com/ndeadly/MissionControl/blob/master/LICENSE"><img alt="GitHub" src="https://img.shields.io/github/license/ndeadly/MissionControl"></a>
 <a href="https://github.com/ndeadly/MissionControl/releases/latest"><img alt="GitHub release (latest by date)" src="https://img.shields.io/github/v/release/ndeadly/MissionControl"></a>
@@ -91,7 +95,7 @@ Use controllers from other consoles natively on your Nintendo Switch via Bluetoo
 Download the [latest release](https://github.com/ndeadly/MissionControl/releases) .zip and extract to the root of your SD card, allowing the folders to merge and overwriting any existing files. Reboot your console to activate the module and you're done!
 
 ***IMPORTANT: 
-Atmosphère >= 1.12.0 is required to run the latest release of Mission Control on firmware 23.0.0+. Using an older Atmosphère version will cause Mission Control to crash or freeze the system on boot.***
+Atmosphère >= 1.12.2 is required to run the latest release of Mission Control on firmware 23.5.0+. Using an older Atmosphère version will cause Mission Control to crash or freeze the system on boot.***
 
 ### Usage
 
